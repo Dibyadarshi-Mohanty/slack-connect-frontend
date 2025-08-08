@@ -17,7 +17,7 @@ const ChannelList: React.FC = () => {
   useEffect(() => {
     const fetchChannels = async () => {
       try {
-        const response = await axios.get('http://localhost:5000/slack/channels');
+        const response = await axios.get('https://slack-connect-backend-s25v.onrender.com/slack/channels');
         setChannels(response.data.channels);
       } catch (error) {
         console.error('Error fetching channels:', error);
